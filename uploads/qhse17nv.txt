@@ -1,0 +1,356 @@
+Ce manuel QHSE est la propriete exclusive de FERRYCAPITAIN 
+[TITRE] SOMMAIRE 
+
+Ce manuel est construit suivant la trame de l’ISO  dont il reprend les titres des chapitres  
+
+[TITRE]  GENERALITES  
+
+PRESENTATION GENERALE DE L’ENTREPRISE ET DES RESSOURCES  
+
+[TITRE]  SYSTEME DE MANAGEMENT QHSE  
+
+
+
+[TITRE]  EXIGENCES GENERALES  
+
+
+
+[TITRE]  INFORMATIONS DOCUMENTEES  
+
+
+
+[TITRE]  GENERALITES  
+
+
+
+[TITRE]  RESPONSABILITE DE LA DIRECTION  
+
+
+
+[TITRE]  RESPONSABILITE ET ENGAGEMENT DE LA DIRECT ION  
+
+
+
+[TITRE]  ECOUTE CLIENT  
+
+
+
+[TITRE]  PLANIFICATION  
+
+
+
+[TITRE]  RESPONSABILITE AUTORITE ET COMMUNIC ATION  
+
+
+
+[TITRE]  REVUE DE DIRECTION  
+
+
+
+[TITRE]  MANAGEMENT DES RESSOURCES  
+
+
+
+[TITRE]  MISE A DISPOSITION DES RESSOURCES   
+
+
+
+[TITRE]  RESSOURCES HUMAINES  COMPETENCE SENSIBILISATION ET FORMATION  
+
+
+
+[TITRE]  INFRASTRUCTURES  
+
+
+
+[TITRE]  ENVIRONNEMENT DE TRAVAIL  
+
+
+
+[TITRE]  REALISATION DU PRODUIT  
+
+
+
+[TITRE]  PLANIFICATION DE LA REALISATION DU PRODUI T  
+
+
+
+[TITRE]  PROCESSUS RELATIF AUX CLIENTS  
+
+
+
+[TITRE]  CONCEPTION ET DEVELOPPEMENT  
+
+
+
+[TITRE]  ACHATS  
+
+
+
+[TITRE]  PRODUCTION ET PREPARATION DU SERVICE  
+
+
+
+[TITRE]  MAITRISE DES EQUIPEMENTS DE SURVEILLANCE ET DE MESURE  
+
+
+
+[TITRE]  MESURE ANALYSE ET AMELIORATION  
+
+
+
+[TITRE]  GENERALITES  
+
+
+
+[TITRE]  SURVEILLANCE ET MESURAGE  
+
+
+
+[TITRE]  MAITRISE DES ELEMENTS DE SORTIE DE PROCESSUS DES PRODUITS ET SERV ICES NON CONFORMES
+
+  
+
+[TITRE]  AMELIORATION  
+
+   Manuel QHSE Revision  Indice    
+
+[TITRE]  GENERALITES 
+
+Presentation generale de l’entreprise et des ressources  La societe Ferry Capitain est une grosse PME dont le capital appartient a des familles attachees au developpement industriel  et dont le savoirfaire en fonderie fonte et acier usinage et assemblage est reconnu depuis plus de   ans Notre experience da ns la metallurgie le moulage et la construction mecanique nous permet de repondre au mieux aux attentes de nos clients   Le site est implante dans le quart nord est de la France en Haute Marne a Joinville  notre production est principalement expor tee pour  de nos produits Le site a une superficie de ha dont plus de   m de bâtiments couverts et est soumis a autorisation par Arrête Prefectoral du   Notre entreprise qui emploie  personnes est integree au cœur d’un groupe i ndustriel le groupe CIF Compagnie Industrielle et Financière de Bussy comptant actuellement  societes dont  basees en France et  en Allemagne Ressources  
+
+[TITRE]  Le Modelage 
+
+ Notre atelier d’une surface de m est equipe de nombreuses machines traditionnelles ainsi que d’une machine a commande numerique  axes Le personnel est capable  De reparer et de mettre en conformite tous les modèles bois et polystyrène  D’assurer tous les contrôles de s modèles fabriques chez Ferry Capitain ainsi que tous les modèles venus de la soustraitance  De realiser des modèles polystyrène de toutes les dimensions grâce a la commande numerique  
+
+[TITRE]  Le Moulage 
+
+ A l’aide d’un modèle realise en atelier de modelage l’atelier mo ulage fabrique des empreintes en sable furanique dans lequel la fusion viendra couler du metal FERRY CAPITAIN comprend  sites de moulage  moulage fonte et moulage acier Ces sites sont equipes de malaxeurs de grosse s capacites T  heure qui vont servir a faire des moules en châssis m X m  ou des moulages en fosse m X m X m  
+
+[TITRE]  La fusion 
+
+ Notre societe produit environ  t de pièces par an de differentes nuances   Fonte a graphite spheroïdal  Acier faiblement ou fortement alliees acier inox duplex refractaires  Nous sommes equipes de  fours electriques a induction  de differentes capacites de t a t avec de nombreuses poches ainsi que d’un convertisseur AOD de t  Nos capacites de fusion hebdomadaire sont pour la fonte de t et de t pour l’acier  
+
+[TITRE]  Le traitement thermique 
+
+ Manuel QHSE Revision  Indice    Nos capacites en four de traitement thermique nous permettent de couvrir une large gamme de traitements aussi bien sur les aciers carbone et allies acier inox  et fonte a graphite spheroïdal  repondant ainsi a la majorite des demandes des clients Nos equipements incluent     fours a gaz                                                                Normalisation   four electrique                                                          Trempe a air souffle   bains de trempe eau                                                  Trempe a l’eau  hypertrempe  Traitement de revenu  
+
+[TITRE]  Le Parachèvement  
+
+ Nous disposons de differents moyens de parachèvement des pièces comportant    grenailleuses  automatiques et  a jet libre   machine d’oxycoupage avec table   telemanipulateurs de meulage  
+
+[TITRE]  Usinage et Taillage 
+
+ Nous disposons d’un parc de plus de  machines outils pour l’usinage Nous realisons des pièces ebauchees ou  finies d’usinage ou de taillage selon les demandes specifiques de nos clients La plupart de nos machines sont equipees de commande numerique  Moyens d’usinage et de taillage    tours verticaux jusqu’a  mètres de diamètre   tours parallèles jusqu’a  mètres de diamètre et  mètres entre pointes   aleseuses   fraiseuses jusqu’a  mètres de longueur   perceuses   tailleuses de denture pour couronnes roues et pignons jusqu’a  mètres de diamètre  
+
+[TITRE]  Le contrôle 
+
+ Notre societe s’est specialisee dans le contrôle des pièces notamment   Tracage de bruts  Analyses chimiques en laboratoire ◦ Spectrometrie contrôle des sables en fonderie  Essais mecaniques en laboratoire  Contrôles non destructifs  ◦ contrôle dimensionnel ◦ contrôle gammagraphie RT ◦ contrôle magnetoscopique MT ◦ contrôle ressuage PT ◦ contrôle ultrason UT  Metrologie generale et des engrenages  ◦ contrôle geometrique contrôle du pas du profil de la distorsion ◦ tests d’engrènement  Nous avons une equipe de  personnes qualifiees dont    contrôleur certifie niveau III RT et UT   contrôleurs certifies niveau II dans les methodes RT  PT  UT  MT   ingenieurs metallurgistes Manuel QHSE Revision  Indice      contrôleurs certifies COFREND  
+
+[TITRE]  SYSTEME DE MANAGEMENT QHSE 
+
+ 
+
+[TITRE]  Exigences generales 
+
+  FerryCapitain etablit documente et met en œuvre son Système de Management QHSE SM QHSE conformement aux exigences des referentiels ISO  v  ISO  v  OHSAS  v  et ISO    v et les ameliore en permanence La documentation de notre système permet d’assurer la planification le fonctionnement et la maîtrise des processus definis Notre SM QHSE repose sur la satisfaction de nos clients sur le respect des exigences legales et reglementaires en matière de securite et d’environnement normes arrêtes … ainsi que celles liees aux produits  Notre système est base sur une approche processus qui consiste a   Determiner les processus internes et externes  Respecter les exigences des referentiels ISO  v  ISO  v  OHSAS  v et ISO   v  Decrire evaluer et ameliorer en continu les performances de nos processus  Cette approche est definie sur la base du schema cicontre       Un processus transforme des elements d’entree  en elements de sortie la  valeur ajoutee etant mesuree par un indicateur simple et pertinent lequel est associe a un objectif fixe par la Direction Il est divise en  composantes  Personnel Moyens techniques et Instructions  L’approche pr ocessus evoquee ci dessus nous a  conduit a  decouper notre fabrication comme suit   Manuel QHSE Revision  Indice      A ces processus viennent s’integrer toutes les dispositions prises en matière de securite  d’environnement  et de maitrise de l’energie de la prise de commande du produit a sa livraison finale  
+
+[TITRE]  Informations documentees 
+
+
+
+[TITRE]   Generalites 
+
+  Tout produit fabrique et livre par Ferry Capitain doit en tout point correspondre aux differentes normes EN aux autre normes pouvant faire partie des domaines d’application normes internes au groupe etou correspondre aux exi gences specifiques cahier des charges prealablement formulees par nos clients Manuel QHSE Revision  Indice     La politique QHSE est clairement definie par la Direction ainsi que les objectifs a atteindre   Ces objectifs sont definis pendant la revue de Direction e t sont documentes dans un rapport detaille qui est communique a l’ensemble du personnel Afin de garantir la maîtrise du système QHSE  notre societe a mis en place un système documente  permettant d’en mesurer l’efficacite  On distingue  niveaux de documents   Niveau strategique avec le manuel QHSE  Niveau organisationnel avec les procedures  Niveau operationnel avec les documents de travail  La documentation est informatisee et enregistree dans une base documentaire accessible en intranet par tous nos collaborateurs  
+
+[TITRE]  Creation et mise a jour 
+
+  Le manuel QHSE est gere par le service QHSE conformement aux exigences des referentiels ISO  v ISO  v  OHSAS  v et ISO   v  La mise a jour du Manuel QHSE est motivee par le changement des differentes normes ou par un changement important dans l’organisation des règles du SM QHSE Le manuel QHSE est accessible sur l’intranet depuis n’importe quel poste informatique Le manuel QHSE est a la disposition de toute personne ou organisme public ou prive qui en fait la demande  
+
+[TITRE]  Maîtrise des informations documentees 
+
+   Il existe plusieurs documents au sein du système de gestion documentaire   Des documents internes relatifs au SM QHSE   le manuel QHSE les procedures les instructions les consignes les enregistrements …  Des documents externes   documents relatifs aux cahiers des charges des clients fiche s techniques normes et referentiels textes règlementaires contrats avec les prestataires  Une procedure a ete etablie afin de definir les modalites necessaires pour rediger approuver et diffuser un document Les documents peuvent être modifies sur proposition du personnel suite a l’evolution de la règlementation ou suite au changement ou creation d’activite L’ensemble des documents relatifs au fonctionnement du SM QHSE est compile dans un fichier de Gestion documentaire  
+
+[TITRE]  RESPONSABILITE DE LA DIRECTION 
+
+ 
+
+[TITRE]  Responsabilite et engagement de la direction 
+
+  La politique d’entreprise est l’element moteur de la mise en œuvre de l’amelioration continue des performances environnementales et du SM QHSE de l’entreprise Elle fixe l’engagement de la direction a son plus haut niveau Cette politique constitue la base des objectifs et cibles de la societe FERRYCAPITAIN  Manuel 
+
+[TITRE] QHSE 
+
+ProceduresModes operatoires  Instructions EnregistrementFiches securite Produits chimiques  Fiches securite Machines Manuel QHSE Revision  Indice      
+
+[TITRE]  Ecoute client 
+
+ Afin de respecter chaque exigence explicite et implicite enoncees par les clients notre societe analyse chaque commande avant de l’accepter Chaque demande de prix d’un client avant Manuel QHSE Revision  Indice    commande eventuelle fait d’abord l’objet d’une analyse commerciale et technique Les cahiers des charges y compris les exigences en securite et environnement sont analyses par les services concernes  
+
+[TITRE]  Planification 
+
+ 
+
+[TITRE]  Objectifs QHSE 
+
+  Les objectifs QHSE ainsi que les indicateurs sont etablis en fonction des priorites de notre societe et de notre strategie Les objectifs QHSE sont definis a partir de l’analyse environnementale de l’evaluation des risques  au poste de travail  des usages energetiques  ainsi que des exigences legales et autres exigences La faisabilite technique financière et les moyens humains sont pris en compte pour l’etablissement des objectifs des cibles et des actions a mettre en place  Notre societe garantit ainsi une coherence entre les objectifs definis et les systèmes de management QHSE  
+
+[TITRE]  Planification du système de management QHSE 
+
+  Après  validation par la Direction le Programme de Management QHSE est formalise par le service ‘QHSE’ Ce plan contient les actions necessaires a mener au cour s de l’annee ainsi que les moyens engages techniques financiers et humains afin de garantir l’amelioration des processus et par consequent l’amelioration du système  Des revues de Directi on sont realisees de manière a reajuster le programme QHSE toutes les donnees d’entree sont considerees et evaluees audits indicateurs QHSE retour d’information client etat des actions correctives et preventives … Le programme de fabrication est pla nifie dans le cadre des procedures documents et moyens du système  
+
+[TITRE]  Responsabilite autorite et communication 
+
+ 
+
+[TITRE]  Responsabilite et autorite 
+
+  Tout personnel de Ferry Capitain est a tout moment responsable de la qualite de la securite  de la portee environnementale  et de la maitrise des energies de ses activites notamment a travers la declaration des non conformites Les responsabilites relatives aux differentes dispositions pour l e management QHSE ainsi que les participants au système  sont defini es et detaillees dans un document technique diffuse aux personnes concernees et disponible sur le site intranet de l’entreprise  Le personnel en poste est regulièrement forme informe et sensibilise au système QHSE mis en place Le personnel nouvellement embauche ainsi que le personnel interimaire est sensibilise a notre système QHSE par des reunions visant a leur faire connaître notre politique ainsi que notre système qualite securite  environnement et maitrise de l’energie  
+
+[TITRE]  Representant de la Direction 
+
+  Le Responsable QHSE a la responsabilite de la gestion du système QHSE Il a l’autorite et l’independance necessaires   pour assurer l’etablissement des processus mis en œuvre et entretenus  pour rendre compte a la Direction du fonctionnement du système et des besoins d’amelioration actions correctives et preventives Manuel QHSE Revision  Indice     pour maîtriser le traitement des non conformites produit processus et système ainsi que les dysfonctionnements dans les domaines de la securite de la sante  de l’energie et de l’environnement  pour assurer le dialogue avec certains organismes notamment l’insp ection du travail ou la DREAL Direction Regional de l’Environnement de l’Amenagement et du Logement  
+
+[TITRE]  Communication interne 
+
+  L’information concernant le SM QHSE de FerryCapitain peut être relayee par differents supports notamment un journal interne des panneaux d’affichage un reseau de messagerie ainsi que par le site intranet de l’entreprise Les reunions sont egalement l’occasion de faire des point s ponctuels sur l’evolution du SM QHSE aux differents responsables de services   L’ensemble du personnel est informe de l’identite de leurs representants charges des questions de sante de securite et d’environnement   Le service QHSE est charge de relay er l’information qu’elle soit descendante ou ascendante a l’ensemble du personnel  
+
+[TITRE]  Revue de Direction 
+
+  Le système de Management QHSE est examine au moins une fois par an par la Direction le but etant de s’assurer que le système demeure pertinent efficace et de tirer toutes les conclusions afin de planifier les ameliorations necessaires Des reunions avec le comite de pilotage sont realisees regulièrement au cours de l’annee et viennent alimenter la revue de Direction  
+
+[TITRE]  MANAGEMENT DES RESSOURCES 
+
+ 
+
+[TITRE]  Mise a disposition des ressources 
+
+  La societe a pris toutes les dispositions et moyens possibles pour mettre en œuvre au mieux la gestion et l’application du système QHSE afin d’atteindre les objectifs fixes et par consequent de satisfaire aux exigences du client et a la realisation du produit  
+
+[TITRE]  Ressources humaines  Competence sensibilisation et formation 
+
+  La Direction accorde une importance capitale a la formation et a la qualification de son personnel Les besoins en formation sont identifies par les responsables de service avec les interesses et ces besoins sont formalises avec le service des Ressources Humaines  Le service ‘QHSE’ peut egalement en fonction de l’analyse environnementale de l’evaluation des risques professionnels de la revue energetique  ou de programme en cours identifier un besoin en formation La Direction des Ressources Humaines eta blit un projet de plan de formation global interne et externe qui vise les objectifs suivants    L’adaptation continue des collaborateurs aux exigences techniques et de leurs equipements  La prise de conscience des collaborateurs concernant l’impact de le ur travail dans les domaines de la qualite de l’hygiène de la securite  de l’energie et de l’environnement  Une evaluation a chaud et a froid des differentes formations sont realisees les documents sont conserves en sus du service ‘RH’ dans le classeur ‘Formation’ du service ‘QHSE’ Manuel QHSE Revision  Indice     
+
+[TITRE]  Infrastructures 
+
+ Afin de garantir la meilleure qualite des produits notre societe a mis au point des systèmes de maintenance preventive et corrective sur les equipements de production ainsi que les instruments de contrôle Les paramètres physiques tels que l’humidite et la temperature sont contrôles pour la realisation de certaines pièces conformement au cahier des charges du client  Des investissements portant sur l’optimisation des outils de production sur l’en tretien ou la renovation de certains bâtiments ou ayant pour cible l’augmentation de notre prise en compte de l’environnement de la securite et de la sante au travail sont realises tous les ans  Par des interventions regulières lors des arrêtes programme s pour entretien preventif nos installations sont tenues dans un etat optimal FerryCapitain gère egalement la mise en œuvre des moyens logistiques et de communication necessaires a l’obtention de la conformite du produit  
+
+[TITRE]  Environnement de travail 
+
+ Notre societe assure une veille règlementaire dans les domaines Hygiène Securite  Environnement  et energie et met en œuvre les differentes exigences attendues dans le but de garantir a l’ensemble des collaborateurs des environnements de travail sains et sûrs Des etudes de postes des audits des reunions d’echanges avec les operateurs sont egalement realises pour prevenir la survenue d’eventuels dysfonctionnements  
+
+[TITRE]  REALISATION DU PRODUIT 
+
+ 
+
+[TITRE]  Planification de la realisation du produit 
+
+  Les processus necessaires a la realisation du produit ont clairement ete identifies Les exigences relatives au produit font l’objet d’une analyse avant acceptation d’une commande afin de garantir une realisation efficace tant en qualite qu’hygiène et securite  qu’en environnement ainsi qu’en optimisant la maitrise de l’energie necessaire  Notre societe forte de son savoir faire dans son domaine de competences prend en compte les processus necessaires a la realisation du produit et cela en incluant la documentation ainsi  que les ressources maintenance ressources humaines formation … Ces processus font l’objet de diverses procedures et de certains modes operatoires  A chaque etape du processus general des procedures internes ecrites definissent les modes de verification de surveillance de contrôle et d’essai specifiques des pièces Le service ‘QHSE’ les auditeurs internes ou externes identifient les documents de maîtrise  operationnelle a creer afin que les activites produits et services ne soient pas a l’origine  d’un impact environnemental significatif negatif d’un usage energetique significatif ou d’un risque pour la sante et securite des operateurs  Toutes les donnees notamment les enregistrements de contrôle et de surveillance font preuves que nos processus satisfont aux exigences du client ainsi qu’a la realisation du produit  
+
+[TITRE]  Processus relatif aux clients 
+
+  Notre societe determine les exigences règlementaires et specifiees par le client de la realisation du produit jusqu’a la livraison Les exigences relatives aux activites après livraison sont egalement comprises duree de garantie variable selon l’accord commercial Manuel QHSE Revision  Indice     Une revue des exigences est menee avant tout engagement concernant la livraison d’un produit au client Les ecarts entre les exigences d’un contrat ou d’une commande sont resolus  Le retour des services commerciaux et techniques en contact direct avec les clients permet a notre societe de prendre en compte les exigences les dysfonctionnements et les actions correctives et preventives  a mettre en œuvre Le service qualite est charge de traiter les litiges Des actions sont mises en œuvre pour eradiquer les litiges Ces statistiques sont un outil important pour la mesure de l’efficacite de nos critères et objectifs QHSE Des evaluations  par nos clients mais aussi des demandes d’evaluation par nos soins a propos de nos produits et services aux clients sont realisees pour mesurer leur satisfaction a l’egard de notre societe  
+
+[TITRE]  Conception et developpement 
+
+  La maîtrise et le developpement d e produit sont planifies par etapes verifiees et validees au fur et a mesure de la conception du produit par les differents responsables Après lancement de la commande un technicien de F erryCapitain peut se deplacer si necessaire sur le site de production pour relever les elements  necessaires a la conception Des revues de contrat sont regulièrement realisees pour s’assurer que la conception et le developpement soient conformes aux attentes des clients   La validation de la conception pour assurer que le produit soit apte a satisfaire aux exigences pour l’usage connu est realisee avant la mise en œuvre du produit Toute modification de la conception et du developpement est identifiee et conservee par des enregistrements  
+
+[TITRE]  Achats 
+
+ 
+
+[TITRE]  Processus d’achat 
+
+  Les buts de notre politique d’achat sont d’assurer que   Les produits achetes sont conformes aux exigences specifiees par le client normes lois cahier des charges … et a l’identification des besoins ;  La relation qualiteprix est respectee ;  Les produits achetes sont conformes au developpement economique de nos installations ainsi qu’a nos critères d’environnement et de securite Les differents fournisseurs sont evalues annuellement en fonction de leur aptitude a fournir un produit conforme a nos exigences  
+
+[TITRE]  Informations relatives aux achats 
+
+  Les donnees d’achats du produit a acheter ainsi que leurs specifications propres sont mentionnees sur nos commandes pour chaque type de produit desire   Concernant les produits chimiques une demande d’achat est realisee incluant   les renseignements concernant le produit et les conditions d’utilisation et de stockage  la capacite a eliminer les produits usages et les produits inutilises ou perimes  la fourniture de la fiche de donnees de securite du produit concerne  
+
+[TITRE]  Verification du produit achete 
+
+  Une procedure specifique de reception du materiel est appliquee dans tous les services concernes afin de garantir que les produits achetes sont conformes aux specifications du client et adaptes aux methodes de production du site Manuel QHSE Revision  Indice     
+
+[TITRE]  Production et preparation du service 
+
+ 
+
+[TITRE]  Maîtrise de la production et de la preparation du service 
+
+  Le site garantit la qualite des produits par la maîtrise des procedes l’analyse des risques de defauts et l’autocontrôle au niveau de l’execution   Le service ‘QHSE’ garantit une maîtrise des procedes grâce a la stricte application des consignes Les services qualite methode fonderie usinage et bureau d’etude s sont responsables des techniques de base des instructions et consignes de travail La description des etapes successives du processus de fabrication est reprise dans les differentes procedures et instructions de travail du système Par des interventions regulières lors des arrêtes programmes  nos installations sont tenues dans un etat optimal  A chaque etape de production du produit des equipements de surveillance et de mesure sont disponibles pour les equipes de production Un laboratoire interne effectue les contrôles necessaires Des dispositions sont prises et reportees s ur une procedure generale decrivant les operations de protection d’emballage d’expedition et de facturation du produit  Des consignes de securite sont etablies et diffusees pour une utilisation des equipements appropries A partir de l’analyse environne mentale de la revue energetique et de l’evaluation des risques professionnels de la politique des objectifs et cibles le service ‘QHSE’ ou les auditeurs internes ou externes identifient les documents de maîtrise operationnelle a creer afin que les activites produits et services ne soient pas a l’origine d’un risque ou d’un Impact Environnemental Significatif  
+
+[TITRE]  Validation des processus de production et de preparation de service 
+
+ Dans le cas de changements de processus de fabrication l’approbation d ’equipements adequats au bon fonctionnement des nouveaux processus doit être donnee par le service ‘QHSE’ et la Direction techniqueproduction Le processus doit obligatoirement être valide par des essais L’aptitude de ces processus a realiser les resulta ts attendus est demontree lors de ces validations  
+
+[TITRE]  Identification et tracabilite 
+
+ Tout le flux de production est identifiable dès l’entree de la matière première jusqu’au produit final Toutes les pièces sont identifiables d’une part par l’identification  des moules avant les coulees et ensuite par l’utilisation de marqueurs indiquant le numero de commande sur la pièce Concernant les consommables produits chimiques outils … l’historique est realisable grâce aux documents d’approvisionnement  
+
+[TITRE]  Propriete du client 
+
+  Notre societe veille a identifier verifier proteger et sauvegarder la propriete du client comme s’il s’agissait de ses propres produits Les mêmes procedures et modes operatoires sont appliques a la propriete de nos clients Des accords de confidentialite peuvent être etablis suivants les exigences de nos clients  
+
+[TITRE]  Preservation du produit 
+
+ Manuel QHSE Revision  Indice     Les techniques de manutention stockage conditionnement preservation et livraison ont une incidence directe sur la qualite du produit livre  Ordre proprete et securite jouent un grand rôle sur la qualite du produit Des paramètres tels que l’humidite ou la temperature ont une influence directe sur la qualite du produit c’est pour ces raisons qu’un ensemble de dispositions est pris pour assurer la conservation des produits  Manutention  Toutes les pièces sont manutentionnees avec toutes les precautions necessaires Ces techniques ainsi que les moyens de manutention font l’objet de procedures specifiques et necessitent la detention de formations et d’habilitations de conduite de different s equipements du site Conditionnement  Le conditionnement du produit fini est realise par un sous traitant selon les procedures requises qui sont la synthèse des prescriptions des normes en vigueur Des prescriptions speciales des clients cahier des cha rges peuvent être incluses et respectees La tracabilite de chaque produit est realisee Stockage  Tous nos produits sont stockes sous hall couvert Livraisonexpedition  A la commande un client a la possibilite de definir le mode de transport du produit Nous livrons nos produits par camion transport conventionnel ou exceptionnel ou par voie maritime pour la grande expedition  
+
+[TITRE]  Maîtrise des equipements de surveillance et de mesure 
+
+  En vue de garantir un contrôle des produits et procedures satisfaisa nt aux critères de qualite les equipements de contrôle et d’essais sont soumis a des entretiens et etalonnages reguliers Le service Metrologie est responsable de la maintenance et de la verification des appareils de contrôle l’etalonnage est realise sel on les standards de reference identifies l’ensemble de ces operations est enregistre au service metrologie En cas de detection de derive des actions correctives sont immediatement mises en place   FerryCapitain a mis en place une auto surveillance de ses activites et operations pouvant avoir un impact environnemental significatif en conformite avec l’arrête prefectoral d’exploitation Cette auto surveillance s’applique egalement pour les mesures règlementaires en termes de securite et sante  En outre  des verifications periodiques sur les differents appareils pouvant avoir des impacts environnementaux ou qui constituent des elements importants pour la securite  sont programmees  
+
+[TITRE]  MESURE ANALYSE ET AMELIORATION 
+
+ 
+
+[TITRE]  Generalites 
+
+ Les sous chapitres cidessous decrivent de quelle manière notre societe garantit une amelioration continue du SM QHSE ainsi que l’aptitude et l’efficacite des processus du système de management integre pour demontrer   La conformite du produit des mesures de surveillance et de contrôle  ainsi que des statistiques sont appliquees De plus des audits produits sont realises afin de detecter des nonconformites dans les processus de realisation  La conformite du SMQHSE des audits internes sont realises et servent d’entree de donnees de revue de Direction Tous les buts et cibles definis lors de la revue de Direction sont suivis au cours de l’annee  L’amelioration continue des processus ainsi que celle du SM QHSE est appliquee selon la methode de la roue de Deming qui par le s divers moyens et outils decrit comment assurer cette amelioration  Manuel QHSE Revision  Indice    
+
+[TITRE]  Surveillance et mesurage 
+
+ 
+
+[TITRE]  Satisfaction du client 
+
+   
+
+[TITRE]  Audit interne 
+
+  Les audits sont realises pour verifier la conformite avec tous les points du système de management integre et le respect de toutes les exigences procedures et processus Les audits permettent de  Manuel QHSE Revision  Indice     Verifier   L’existence la mise en œuvre l’application du Système de Management QHSE mis en place au sein de la societe ;  La conformite aux exigences des referentiels ISO  ISO   ISO   et OHSAS  ;  Garantir l’application de la politique QHSE ;  Juger l’aptitude du système de management a atteindre les objectifs ;  Detecter les actions d’amelioration a mettre en œuvre  Il existe  types d’audits   Les audits systèmes internes  Les audits de comportement flash  Les audits aux postes  Les audits produits  Les audits internes croises du groupe CIF  Les auditeurs preparent ensemble un programme d’audit s qui contient les processus et les services Il tient compte des resultats des audits precedents et evalue les resultats obtenus La gestion des audits QHSE et les exigences demandees par les normes font l’objet de procedures ecrites specifiques  
+
+[TITRE]  Surveillance et mesure des processus 
+
+  Des procedures de contrôl e maîtrise du produit non conforme definissent les contrôles a effectuer sur le produit ainsi que les contrôles a effectuer que les processus de fabrication ayant directement une incidence sur la qualite du produit sur les impacts environnementaux  les energies mises en oeuvres ou les risques pour les travailleurs Certains paramètres et indicateurs sont utilises pour la surveillance des processus mis en place dans notre système QHSE Ces indicateurs sont surveilles constamment et servent de donnees d’entree a la revue de Direction d’où decouleront des actions correctives et preventives un plan qualite securite  energie et environnement en vue d’ameliorations ou de mise en place de nouveaux buts et objectifs  
+
+[TITRE]  Surveillance et mesure du produit 
+
+   Afin de maîtriser la surveillance et la mesure du produit deux axes majeurs sont suivis   La formation du personnel pour le contrôle visuel  Les contrôles precis du produit a l’aide d’appareils de mesure geres par le service Contrôle  L’elaboration de certificats de contrôle des pièces revient au service Contrôle  
+
+[TITRE]  Maîtrise des elements de sortie de processus des produits et services non 
+
+conformes   Lorsqu’une nonconformite règlementaire documentaire applicative est identifiee une fiche de demande d’action corrective DAC est emise via un logiciel informatique   Le service ‘QHSE’ est charge de determiner les causes des non conformites Il se fait aider par les responsables de service et toute personne qu’il jugera utile   Manuel QHSE Revision  Indice    Une fois les causes identifiees le service ‘QHSE’ determine les actions correctives ou preventives a mettre en œuvre Il nomme un ou des responsables  pour chaque action et fixe une echeance Le responsable de l’action recoit automatiquement via sa messagerie electronique  une copie de la demande d’action corrective DAC l’informant de l’action a mettre en œuvre afin de supprimer la cause   Concernant la prevention des situations d’urgence et la capacite a reagir l’identification des accidents potentiels et des situation s d’urgence ainsi que la capacite a prevenir et a reduire les impacts sont definies dans un plan d’urgence interne  
+
+[TITRE]  Analyse des donnees 
+
+  Les differents services ont mis en  place des indicateurs et des statistiques afin de pouvoir mesurer l’impact et les resultats des divers processus mis en place dans notre societe cela afin de pouvoir etablir des donnees d’entree pour la revue de Direction  
+
+[TITRE]  Audit interne 
+
+  Les audits son t realises pour verifier la conformite avec tous les points du système de management integre et le respect de toutes les exigences procedures et processus Les audits permettent de   Verifier   L’existence la mise en œuvre l’application du Système de Ma nagement QHSE mis en place au sein de la societe ;  La conformite aux exigences des referentiels ISO  ISO   ISO   et OHSAS  ;  Garantir l’application de la politique QHSE ;  Juger l’aptitude du système de management a atteindre les objectifs ;  Detecter les actions d’amelioration a mettre en œuvre  Il existe  types d’audits   Les audits systèmes internes  Les audits de comportement flash  Les audits aux postes  Les audits produits  Les audits internes croises du groupe CIF  Les auditeurs preparent ensemble un programme d’audits qui contient les processus et les services Il tient compte des resultats des audits precedents et evalue les resultats obtenus La gestion des audits QHSE et les exigences demandees par les normes font l’objet de procedures ecrites specifiques   
+
+[TITRE]  Amelioration 
+
+  
+
+[TITRE]  Nonconformite et actions correctives 
+
+  Une nonconformite peut être signalee par ecrit par chaque membre du personnel de la societe qui la transmet au service ‘QHSE’ Ces non conformites ou remarques peuvent  être de tout ordre proposition d’amelioration La mise en œuvre d’une Action correctiveAction preventive est decidee par la Direction avec le service ‘QHSE’ et le service concerne Les Manuel QHSE Revision  Indice      
+
+[TITRE]                          
+
+Planifier  Ameliorer Evaluer Executer domaines de la qualite de l’environnement de l’energie et de la s ecurite et sante au travail sont concernes par cette approche du traitement des ACAP L’ACAP s’effectue alors sous la surveillance du service ‘QHSE’ etou Service Technique Production Des procedures respectives definissent les verifications de l’application  A partir des non conformites des reclamations clients des actions correctives … la Direction Technique en cooperation avec le service ‘QHSE’ et le service concerne decide de la mise en œuvre des actions preventives au cours des revues de Direction  La mise en œuvre ainsi que l’effet produit par les actions correctivespreventives sont systematiquement verifies par des audits internes etou l’analyse des donnees   
+
+[TITRE]  Amelioration continue 
+
+  En vue d’ameliorer l’efficacite du système de management QHSE notre societe u tilise la politique Entreprise en place ainsi que les objectifs QHSE les resultats d’audits l’analyse des donnees les actions correctives et preventives et la revue de Direction                     Planifier l’action a realiser Plan  Realiser l’action Do  Verifier l’efficacite de l’action Check  Standardiser la situation amelioree Act Manuel QHSE Revision  Indice    Manuel QHSE Revision  Indice     Manuel QHSE Revision  Indice     Manuel QHSE Revision  Indice     

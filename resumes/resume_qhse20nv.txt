@@ -1,0 +1,15 @@
+Ce texte est un guide d'application détaillé de la norme internationale **ISO 45001**, dédiée aux **systèmes de management de la santé et de la sécurité au travail (SMSST)**.
+
+Il explique que l'ISO 45001 est la première norme internationale certifiable dans ce domaine, issue d'un consensus mondial, et vise à prévenir les traumatismes et pathologies liés au travail tout en promouvant des lieux de travail sûrs et sains via une démarche d'amélioration continue.
+
+Le texte met en avant plusieurs aspects clés de la norme :
+*   L'importance cruciale du **leadership de la direction** et de son engagement.
+*   La **participation et la consultation active des travailleurs** à tous les niveaux.
+*   L'intégration de la **réglementation** comme socle, mais en allant au-delà par une approche proactive.
+*   L'accent mis sur la **santé** (y compris psychologique) au même titre que la sécurité.
+*   L'adoption de la **structure de haut niveau (HLS)** commune aux autres normes ISO (comme ISO 9001 et 14001), facilitant l'intégration des systèmes QSE.
+*   L'introduction de la notion d'**"effectivité"** pour évaluer la pertinence et l'efficacité des actions.
+
+La mise en œuvre de l'ISO 45001 apporte des bénéfices multiples : humains (réduction des accidents et maladies, amélioration du bien-être), organisationnels (meilleure maîtrise des risques et processus), sociaux (amélioration de l'image, dialogue social apaisé) et financiers (gains de compétitivité, réduction de l'absentéisme).
+
+Rédigé par Marie-Hélène Lefebvre, une spécialiste ayant participé à son élaboration, ce guide offre une approche pédagogique pour comprendre et déployer efficacement un SMSST, en s'appuyant sur le cycle PDCA (Plan-Do-Check-Act) et en fournissant des outils, des exemples concrets et des pièges à éviter.

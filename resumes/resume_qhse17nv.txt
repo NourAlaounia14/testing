@@ -1,0 +1,14 @@
+Ce texte est le **Manuel QHSE (Qualité, Hygiène, Sécurité, Environnement) de FERRYCAPITAIN**, une grande PME française spécialisée dans la fonderie, l'usinage et l'assemblage, reconnue pour son savoir-faire centenaire.
+
+Le manuel décrit le Système de Management QHSE de l'entreprise, qui est conçu selon la structure de l'**ISO 9001 (Qualité), ISO 14001 (Environnement), OHSAS 18001 (Santé et Sécurité au travail) et ISO 50001 (Management de l'énergie)**. Il s'appuie sur une **approche processus** pour assurer l'amélioration continue, la satisfaction des clients, le respect des exigences légales et réglementaires, et la maîtrise des impacts liés aux produits et activités.
+
+Il détaille les aspects suivants :
+
+1.  **Présentation de l'entreprise et de ses ressources** : Description de FERRYCAPITAIN, de ses installations (modelage, moulage, fusion, traitement thermique, parachèvement, usinage, contrôle) et de ses capacités industrielles.
+2.  **Le Système de Management QHSE** : Exigences générales, documentation du système (manuel, procédures, instructions), gestion des informations documentées (création, mise à jour, maîtrise).
+3.  **La Responsabilité de la Direction** : Engagement de la direction, politique QHSE, définition des objectifs, écoute client, planification des actions, responsabilités de chacun, communication interne et revue annuelle du système.
+4.  **Le Management des Ressources** : Mise à disposition des ressources humaines (compétences, formation, sensibilisation), infrastructures (maintenance, investissements, maîtrise des paramètres physiques) et assurance d'un environnement de travail sain et sûr.
+5.  **La Réalisation du Produit** : Planification des processus, gestion des relations clients (analyse des exigences, retours), conception et développement, achats (évaluation des fournisseurs, vérification des produits), maîtrise de la production (traçabilité, préservation du produit) et contrôle des équipements de mesure.
+6.  **La Mesure, l'Analyse et l'Amélioration** : Surveillance de la satisfaction client, réalisation d'audits internes (système, produit, comportement), mesure des processus et des produits, gestion des non-conformités (actions correctives et préventives) et analyse des données pour une amélioration continue basée sur la méthode PDCA (Planifier-Réaliser-Vérifier-Agir).
+
+En somme, ce manuel est le référentiel détaillé qui guide FERRYCAPITAIN dans la gestion intégrée et performante de la qualité de ses produits, de la santé et sécurité de ses collaborateurs, de son impact environnemental et de son efficacité énergétique.

@@ -1,0 +1,41 @@
+Ce texte, extrait de "Les fondamentaux de l’audit qualité" de Jean-Pierre Madoz et Laurent Note, présente une exploration détaillée de l'audit qualité, de sa définition à sa mise en œuvre, en passant par ses différents types et l'importance de son approche professionnelle.
+
+**Définition et Principes Fondamentaux de l'Audit :**
+Un audit est un **examen indépendant d'une organisation ou d'un fournisseur**, visant à renforcer la confiance de ses clients et parties prenantes. Il ne s'agit pas d'une inspection ni d'un simple contrôle technique, mais plutôt d'une **constat partagé** de l'organisation. La métaphore de l'**"effet miroir"** est centrale : l'audit permet à l'audité de se "voir" et d'identifier les pistes d'amélioration. Les audits reposent sur des principes éthiques (déontologie, impartialité, conscience professionnelle, indépendance, approche basée sur des preuves).
+
+**Finalités et Types d'Audits :**
+L'audit vise à **satisfaire des besoins** tels que l'évaluation pré-contractuelle de fournisseurs, le suivi de prestations ou projets, et surtout l'**amélioration continue interne** (volonté de s'améliorer, souvent exigée par les normes ISO). Il peut servir de "coup de fouet" pour l'organisme, les audités et les auditeurs. Le **champ d'audit** (ce qui est examiné) doit être clairement défini.
+On distingue plusieurs types d'audits :
+*   **Selon la partie prenante :**
+    *   **Interne :** Initié par l'organisme lui-même pour son amélioration.
+    *   **Fournisseur (seconde partie) :** Initié par un client pour évaluer ou suivre un fournisseur.
+    *   **Tierce partie (certification) :** Réalisé par un organisme indépendant pour reconnaître le niveau de maturité d'un système.
+*   **Selon le domaine :**
+    *   **Système :** Concerne l'ensemble du système de management (qualité, environnement, sécurité).
+    *   **Processus :** Focalisé sur le fonctionnement d'un processus spécifique au sein de l'organisation.
+    *   **Application (produit/projet) :** Axé sur la conformité d'une prestation ou d'un projet particulier.
+*   **Selon la nature (degré de maturité) :**
+    *   **Diagnostic :** Pour les systèmes peu matures, privilégiant les "remarques" aux "non-conformités".
+    *   **Évaluation :** Pour les systèmes plus avancés, afin de mesurer l'atteinte d'objectifs ou préparer une certification.
+    *   **Suivi :** Pour vérifier la mise en œuvre des actions d'amélioration issues d'audits précédents.
+
+**Le Processus d'Audit (Approche PDCA) :**
+L'audit s'inscrit dans un processus méthodique, souvent structuré selon la roue de Deming (PDCA : Planifier, Réaliser, Vérifier, Agir) :
+1.  **Préparation (Plan) :** Phase cruciale et souvent sous-estimée. Elle inclut la planification (définition des besoins, programme d'audits pluriannuels/annuels), la constitution de l'équipe d'audit (compétences, gestion des éventuels refus d'auditeurs), et la préparation logistique (documents, lieu, date). L'appréciation de la maturité de l'organisme guide cette phase.
+2.  **Réalisation sur le terrain (Do) :** C'est le moment clé où l'"effet miroir" opère. Elle commence par une **réunion d'ouverture** (présentation, confirmation du plan), suivie des **activités d'audit** (questions-réponses, recueil de preuves documentaires et sur le terrain, détection des écarts) et se termine par une **réunion de restitution** (présentation des points forts, des "non-conformités" et "remarques", validation par l'audité). Les auditeurs ne doivent pas donner de conseils, c'est la responsabilité de l'audité.
+3.  **Rapport et Suivi (Check/Act) :** Le **rapport d'audit** est un livrable indispensable, concis et factuel, qui formalise l'image "figée" de l'organisation. Il doit être rédigé et diffusé rapidement. Le suivi des actions d'amélioration découle des conclusions du rapport.
+
+**Conduire l'Audit de Manière Professionnelle :**
+Un "bon audit" ne se limite pas à une bonne ambiance ; il doit être efficace, identifier les risques et permettre l'amélioration réelle. La **notion de risque** est fondamentale à tous les niveaux de l'audit. Les **qualités humaines** de l'auditeur (intégrité, diplomatie, capacité d'écoute et d'analyse, autonomie) sont essentielles, tout comme une **formation continue** et un **accompagnement** par des pairs expérimentés. La **reconnaissance** du rôle de l'auditeur, souvent manquante en interne, est un enjeu pour attirer et retenir les talents.
+
+**Audit de Processus Spécifique :**
+Le texte met l'accent sur l'audit de processus, visant à vérifier la conformité, l'efficacité, et l'efficience. Il suggère d'auditer les processus en se basant sur les exigences de la norme ISO 9001, en examinant :
+*   La **finalité** (objectifs, lien avec la satisfaction client).
+*   Le **séquencement et les interactions** avec d'autres processus.
+*   Les **procédures ou règles spécifiques** de fonctionnement.
+*   Les **ressources** (humaines, matérielles, environnementales) via la méthode des "5M".
+*   La **surveillance et la mesure** (indicateurs de performance).
+*   Les **actions d'amélioration** (correctives et préventives).
+Une attention particulière est portée aux **processus externalisés**, dont la maîtrise reste la responsabilité de l'organisme audité, même s'ils sont confiés à un tiers. L'évaluation de la **maturité d'un processus** permet de situer son niveau de maîtrise et d'amélioration.
+
+En somme, l'audit qualité est un outil structuré et exigeant, indispensable pour la **confiance** et l'**amélioration continue** des organisations, nécessitant professionnalisme, compétences et une bonne compréhension de l'organisme audité et de ses processus.

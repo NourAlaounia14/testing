@@ -1,0 +1,905 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AI PDF Analyzer - Intelligence Artificielle</title>
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap');
+        
+        :root {
+            --primary-gradient: linear-gradient(135deg, #667eea 0%, #764ba2 50%, #f093fb 100%);
+            --secondary-gradient: linear-gradient(135deg, #4facfe 0%, #00f2fe 100%);
+            --dark-gradient: linear-gradient(135deg, #0c0c0c 0%, #1a1a1a 100%);
+            --glass-bg: rgba(255, 255, 255, 0.1);
+            --glass-border: rgba(255, 255, 255, 0.2);
+            --text-primary: #ffffff;
+            --text-secondary: rgba(255, 255, 255, 0.8);
+            --shadow-primary: 0 25px 50px -12px rgba(0, 0, 0, 0.25);
+            --shadow-glow: 0 0 50px rgba(102, 126, 234, 0.3);
+        }
+
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Inter', -apple-system, BlinkMacSystemFont, sans-serif;
+            background: #0a0a0a;
+            background-image: 
+                radial-gradient(circle at 20% 20%, rgba(102, 126, 234, 0.3) 0%, transparent 50%),
+                radial-gradient(circle at 80% 80%, rgba(118, 75, 162, 0.3) 0%, transparent 50%),
+                radial-gradient(circle at 40% 40%, rgba(75, 192, 192, 0.2) 0%, transparent 50%);
+            min-height: 100vh;
+            overflow-x: hidden;
+            position: relative;
+        }
+
+        .particles {
+            position: fixed;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            z-index: 1;
+            pointer-events: none;
+        }
+
+        .particle {
+            position: absolute;
+            background: rgba(102, 126, 234, 0.6);
+            border-radius: 50%;
+            animation: float 20s infinite linear;
+        }
+
+        @keyframes float {
+            0% { transform: translateY(100vh) rotate(0deg); opacity: 0; }
+            10% { opacity: 1; }
+            90% { opacity: 1; }
+            100% { transform: translateY(-100vh) rotate(360deg); opacity: 0; }
+        }
+
+        .app-container {
+            position: relative;
+            z-index: 10;
+            min-height: 100vh;
+            padding: 20px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+        }
+
+        .main-card {
+            background: var(--glass-bg);
+            backdrop-filter: blur(20px);
+            border: 1px solid var(--glass-border);
+            border-radius: 24px;
+            box-shadow: var(--shadow-primary);
+            max-width: 1200px;
+            width: 100%;
+            overflow: hidden;
+            position: relative;
+            transition: all 0.6s cubic-bezier(0.175, 0.885, 0.32, 1.275);
+        }
+
+        .main-card:hover {
+            transform: perspective(1000px) rotateX(2deg) scale(1.01);
+            box-shadow: var(--shadow-primary), var(--shadow-glow);
+        }
+
+        .hero-section {
+            background: var(--primary-gradient);
+            padding: 60px 40px;
+            text-align: center;
+            position: relative;
+            overflow: hidden;
+        }
+
+        .hero-section::before {
+            content: '';
+            position: absolute;
+            top: -50%;
+            left: -50%;
+            width: 200%;
+            height: 200%;
+            background: repeating-linear-gradient(
+                45deg,
+                rgba(255,255,255,0.1) 0px,
+                rgba(255,255,255,0.1) 1px,
+                transparent 1px,
+                transparent 20px
+            );
+            animation: slide 20s linear infinite;
+        }
+
+        @keyframes slide {
+            0% { transform: translateX(-50px) translateY(-50px); }
+            100% { transform: translateX(0px) translateY(0px); }
+        }
+
+        .hero-content {
+            position: relative;
+            z-index: 2;
+        }
+
+        .hero-title {
+            font-size: clamp(2.5rem, 6vw, 4rem);
+            font-weight: 800;
+            color: var(--text-primary);
+            margin-bottom: 15px;
+            background: linear-gradient(45deg, #ffffff, #f0f0f0, #ffffff);
+            background-size: 200% 200%;
+            background-clip: text;
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            animation: shimmer 3s ease-in-out infinite;
+        }
+
+        @keyframes shimmer {
+            0%, 100% { background-position: 0% 50%; }
+            50% { background-position: 100% 50%; }
+        }
+
+        .hero-subtitle {
+            font-size: 1.25rem;
+            color: var(--text-secondary);
+            margin-bottom: 30px;
+            animation: fadeInUp 1s ease-out 0.3s both;
+        }
+
+        .ai-badge {
+            display: inline-flex;
+            align-items: center;
+            background: rgba(255, 255, 255, 0.15);
+            backdrop-filter: blur(10px);
+            border: 1px solid rgba(255, 255, 255, 0.2);
+            border-radius: 50px;
+            padding: 8px 20px;
+            font-size: 0.9rem;
+            font-weight: 600;
+            color: var(--text-primary);
+            animation: pulse 2s ease-in-out infinite;
+        }
+
+        @keyframes pulse {
+            0%, 100% { transform: scale(1); }
+            50% { transform: scale(1.05); }
+        }
+
+        .upload-section {
+            padding: 50px 40px;
+        }
+
+        .upload-container {
+            position: relative;
+            background: rgba(255, 255, 255, 0.05);
+            border-radius: 20px;
+            border: 2px dashed rgba(102, 126, 234, 0.4);
+            padding: 60px 40px;
+            text-align: center;
+            transition: all 0.4s cubic-bezier(0.175, 0.885, 0.32, 1.275);
+            overflow: hidden;
+        }
+
+        .upload-container::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: -100%;
+            width: 100%;
+            height: 100%;
+            background: linear-gradient(90deg, transparent, rgba(102, 126, 234, 0.1), transparent);
+            transition: left 0.6s;
+        }
+
+        .upload-container:hover::before {
+            left: 100%;
+        }
+
+        .upload-container:hover {
+            border-color: rgba(102, 126, 234, 0.8);
+            background: rgba(102, 126, 234, 0.1);
+            transform: translateY(-5px);
+            box-shadow: 0 20px 40px rgba(102, 126, 234, 0.2);
+        }
+
+        .upload-icon {
+            font-size: 4rem;
+            margin-bottom: 20px;
+            animation: bounce 2s ease-in-out infinite;
+            display: block;
+        }
+
+        @keyframes bounce {
+            0%, 20%, 50%, 80%, 100% { transform: translateY(0); }
+            40% { transform: translateY(-20px); }
+            60% { transform: translateY(-10px); }
+        }
+
+        .upload-text {
+            font-size: 1.3rem;
+            font-weight: 600;
+            color: var(--text-primary);
+            margin-bottom: 10px;
+        }
+
+        .upload-subtext {
+            color: var(--text-secondary);
+            margin-bottom: 30px;
+        }
+
+        .file-input-wrapper {
+            position: relative;
+            display: inline-block;
+            margin-bottom: 30px;
+        }
+
+        .file-input-advanced {
+            position: relative;
+            overflow: hidden;
+            display: inline-block;
+        }
+
+        .file-input-advanced input[type=file] {
+            position: absolute;
+            left: -9999px;
+        }
+
+        .file-input-btn {
+            background: var(--secondary-gradient);
+            border: none;
+            color: white;
+            padding: 16px 32px;
+            border-radius: 50px;
+            font-size: 1rem;
+            font-weight: 600;
+            cursor: pointer;
+            transition: all 0.3s ease;
+            position: relative;
+            overflow: hidden;
+            box-shadow: 0 10px 25px rgba(79, 172, 254, 0.3);
+        }
+
+        .file-input-btn::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: -100%;
+            width: 100%;
+            height: 100%;
+            background: linear-gradient(90deg, transparent, rgba(255,255,255,0.2), transparent);
+            transition: left 0.6s;
+        }
+
+        .file-input-btn:hover::before {
+            left: 100%;
+        }
+
+        .file-input-btn:hover {
+            transform: translateY(-3px);
+            box-shadow: 0 15px 35px rgba(79, 172, 254, 0.4);
+        }
+
+        .submit-btn-advanced {
+            background: var(--primary-gradient);
+            border: none;
+            color: white;
+            padding: 18px 40px;
+            border-radius: 50px;
+            font-size: 1.1rem;
+            font-weight: 700;
+            cursor: pointer;
+            transition: all 0.4s cubic-bezier(0.175, 0.885, 0.32, 1.275);
+            position: relative;
+            overflow: hidden;
+            box-shadow: 0 15px 35px rgba(102, 126, 234, 0.3);
+            text-transform: uppercase;
+            letter-spacing: 1px;
+        }
+
+        .submit-btn-advanced::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: -100%;
+            width: 100%;
+            height: 100%;
+            background: linear-gradient(90deg, transparent, rgba(255,255,255,0.3), transparent);
+            transition: left 0.8s;
+        }
+
+        .submit-btn-advanced:hover::before {
+            left: 100%;
+        }
+
+        .submit-btn-advanced:hover {
+            transform: translateY(-5px) scale(1.05);
+            box-shadow: 0 25px 50px rgba(102, 126, 234, 0.4);
+        }
+
+        .submit-btn-advanced:active {
+            transform: translateY(-2px) scale(1.02);
+        }
+
+        .loading-overlay {
+            position: fixed;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            background: rgba(10, 10, 10, 0.9);
+            backdrop-filter: blur(10px);
+            z-index: 1000;
+            display: none;
+            align-items: center;
+            justify-content: center;
+        }
+
+        .loading-content {
+            text-align: center;
+            color: white;
+        }
+
+        .loading-spinner {
+            width: 80px;
+            height: 80px;
+            border: 4px solid rgba(102, 126, 234, 0.3);
+            border-top: 4px solid #667eea;
+            border-radius: 50%;
+            animation: spin 1s linear infinite;
+            margin: 0 auto 20px;
+        }
+
+        @keyframes spin {
+            0% { transform: rotate(0deg); }
+            100% { transform: rotate(360deg); }
+        }
+
+        .results-section {
+            display: none;
+            padding: 40px;
+        }
+
+        .results-grid {
+            display: grid;
+            gap: 30px;
+            margin-bottom: 40px;
+        }
+
+        .result-card-advanced {
+            background: rgba(255, 255, 255, 0.08);
+            backdrop-filter: blur(15px);
+            border: 1px solid rgba(255, 255, 255, 0.1);
+            border-radius: 20px;
+            overflow: hidden;
+            transition: all 0.4s cubic-bezier(0.175, 0.885, 0.32, 1.275);
+            position: relative;
+            transform-style: preserve-3d;
+        }
+
+        .result-card-advanced::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 0;
+            right: 0;
+            height: 3px;
+            background: var(--primary-gradient);
+            opacity: 0;
+            transition: opacity 0.3s ease;
+        }
+
+        .result-card-advanced:hover::before {
+            opacity: 1;
+        }
+
+        .result-card-advanced:hover {
+            transform: translateY(-10px) rotateX(5deg);
+            box-shadow: 0 25px 50px rgba(0, 0, 0, 0.2), 0 0 30px rgba(102, 126, 234, 0.2);
+        }
+
+        .card-header-advanced {
+            background: rgba(102, 126, 234, 0.1);
+            padding: 25px 30px;
+            border-bottom: 1px solid rgba(255, 255, 255, 0.1);
+        }
+
+        .card-title {
+            font-size: 1.4rem;
+            font-weight: 700;
+            color: var(--text-primary);
+            display: flex;
+            align-items: center;
+            margin-bottom: 8px;
+        }
+
+        .card-icon {
+            width: 24px;
+            height: 24px;
+            margin-right: 12px;
+            filter: drop-shadow(0 0 10px rgba(102, 126, 234, 0.5));
+        }
+
+        .card-subtitle {
+            color: var(--text-secondary);
+            font-size: 0.9rem;
+        }
+
+        .card-content-advanced {
+            padding: 30px;
+            color: var(--text-secondary);
+            line-height: 1.8;
+            font-size: 1.05rem;
+        }
+
+        .card-content-advanced h3 {
+            color: var(--text-primary);
+            margin-bottom: 15px;
+            font-weight: 600;
+        }
+
+        .card-content-advanced p {
+            margin-bottom: 16px;
+        }
+
+        .card-content-advanced ul,
+        .card-content-advanced ol {
+            margin-left: 20px;
+            margin-bottom: 16px;
+        }
+
+        .card-content-advanced li {
+            margin-bottom: 8px;
+        }
+
+        .result-card-advanced.express {
+            border-left: 4px solid #10b981;
+        }
+
+        .result-card-advanced.detailed {
+            border-left: 4px solid #f59e0b;
+        }
+
+        .result-card-advanced.complete {
+            border-left: 4px solid #8b5cf6;
+        }
+
+        .back-btn-advanced {
+            background: rgba(255, 255, 255, 0.1);
+            backdrop-filter: blur(10px);
+            border: 2px solid rgba(255, 255, 255, 0.2);
+            color: var(--text-primary);
+            text-decoration: none;
+            padding: 16px 32px;
+            border-radius: 50px;
+            font-weight: 600;
+            transition: all 0.4s ease;
+            display: inline-flex;
+            align-items: center;
+            position: relative;
+            overflow: hidden;
+        }
+
+        .back-btn-advanced::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: -100%;
+            width: 100%;
+            height: 100%;
+            background: var(--primary-gradient);
+            transition: left 0.6s;
+            z-index: -1;
+        }
+
+        .back-btn-advanced:hover::before {
+            left: 0;
+        }
+
+        .back-btn-advanced:hover {
+            transform: translateX(-5px);
+            border-color: transparent;
+            box-shadow: 0 10px 25px rgba(102, 126, 234, 0.3);
+        }
+
+        .back-icon {
+            margin-right: 8px;
+            transition: transform 0.3s ease;
+        }
+
+        .back-btn-advanced:hover .back-icon {
+            transform: translateX(-3px);
+        }
+
+        .stats-bar {
+            display: flex;
+            justify-content: space-around;
+            background: rgba(255, 255, 255, 0.05);
+            border-radius: 15px;
+            padding: 20px;
+            margin: 30px 0;
+        }
+
+        .stat-item {
+            text-align: center;
+        }
+
+        .stat-number {
+            font-size: 2rem;
+            font-weight: 800;
+            color: var(--text-primary);
+            display: block;
+        }
+
+        .stat-label {
+            font-size: 0.9rem;
+            color: var(--text-secondary);
+            text-transform: uppercase;
+            letter-spacing: 1px;
+        }
+
+        @media (max-width: 768px) {
+            .app-container {
+                padding: 10px;
+            }
+
+            .hero-section {
+                padding: 40px 20px;
+            }
+
+            .upload-section,
+            .results-section {
+                padding: 30px 20px;
+            }
+
+            .upload-container {
+                padding: 40px 20px;
+            }
+
+            .stats-bar {
+                flex-direction: column;
+                gap: 20px;
+            }
+
+            .main-card:hover {
+                transform: none;
+            }
+        }
+
+        @keyframes fadeInUp {
+            from {
+                opacity: 0;
+                transform: translateY(50px);
+            }
+            to {
+                opacity: 1;
+                transform: translateY(0);
+            }
+        }
+
+        @keyframes slideInRight {
+            from {
+                opacity: 0;
+                transform: translateX(50px);
+            }
+            to {
+                opacity: 1;
+                transform: translateX(0);
+            }
+        }
+
+        .fade-in-up {
+            animation: fadeInUp 0.8s ease-out both;
+        }
+
+        .slide-in-right {
+            animation: slideInRight 0.8s ease-out both;
+        }
+
+        .delay-1 { animation-delay: 0.1s; }
+        .delay-2 { animation-delay: 0.2s; }
+        .delay-3 { animation-delay: 0.3s; }
+        .delay-4 { animation-delay: 0.4s; }
+    </style>
+</head>
+<body>
+    <div class="particles" id="particles"></div>
+
+    <div class="loading-overlay" id="loadingOverlay">
+        <div class="loading-content">
+            <div class="loading-spinner"></div>
+            <h3>Analyse IA en cours...</h3>
+            <p>Intelligence artificielle en train d'analyser votre document</p>
+        </div>
+    </div>
+
+    <div class="app-container">
+        <div class="main-card" id="mainCard">
+            <div id="upload-page">
+                <div class="hero-section">
+                    <div class="hero-content">
+                        <div class="ai-badge fade-in-up">
+                            🤖 Intelligence Artificielle Avancée
+                        </div>
+                        <h1 class="hero-title fade-in-up delay-1">AI PDF Analyzer</h1>
+                        <p class="hero-subtitle fade-in-up delay-2">
+                            Transformez vos documents PDF en résumés intelligents avec notre IA de nouvelle génération
+                        </p>
+                    </div>
+                </div>
+
+                <div class="upload-section">
+                    <form action="/" method="post" enctype="multipart/form-data" id="uploadForm">
+                        <div class="upload-container fade-in-up delay-3" id="uploadContainer">
+                            <div class="upload-icon">📄</div>
+                            <div class="upload-text">Glissez-déposez votre PDF ici</div>
+                            <div class="upload-subtext">ou cliquez pour sélectionner un fichier</div>
+                            
+                            <div class="file-input-wrapper">
+                                <div class="file-input-advanced">
+                                    <input type="file" name="fichier" required accept=".pdf" id="fileInput">
+                                    <label for="fileInput" class="file-input-btn">
+                                        Sélectionner PDF
+                                    </label>
+                                </div>
+                            </div>
+                            
+                            <div class="upload-subtext">
+                                <small>Formats supportés: PDF • Taille max: 10MB • Sécurisé et privé</small>
+                            </div>
+                        </div>
+
+                        <div class="stats-bar fade-in-up delay-4">
+                            <div class="stat-item">
+                                <span class="stat-number">99.9%</span>
+                                <span class="stat-label">Précision</span>
+                            </div>
+                            <div class="stat-item">
+                                <span class="stat-number">&lt;30s</span>
+                                <span class="stat-label">Vitesse</span>
+                            </div>
+                            <div class="stat-item">
+                                <span class="stat-number">128</span>
+                                <span class="stat-label">Langues</span>
+                            </div>
+                            <div class="stat-item">
+                                <span class="stat-number">∞</span>
+                                <span class="stat-label">Possibilités</span>
+                            </div>
+                        </div>
+
+                        <div style="text-align: center;">
+                            <button type="submit" class="submit-btn-advanced fade-in-up delay-4">
+                                🚀 Lancer l'analyse IA
+                            </button>
+                        </div>
+                    </form>
+                </div>
+            </div>
+      <div id="results-page" class="results-section" 
+     {% if resumecourt %}
+    style="display: block;"  
+    {% else %}
+    style="display: none;"
+    {% endif %}
+
+
+                <div class="hero-section">
+                    <div class="hero-content">
+                        <h1 class="hero-title">Analyse Terminée</h1>
+                        <p class="hero-subtitle">Document: <span id="doc-title">{{  }}</span></p>
+                        <div class="ai-badge">
+                            ✅ Traité par IA GPT-4 Turbo
+                        </div>
+                    </div>
+                </div>
+
+                <div class="results-section">
+                    <div class="results-grid">
+                        <div class="result-card-advanced express fade-in-up">
+                            <div class="card-header-advanced">
+                                <div class="card-title">
+                                    <span class="card-icon">⚡</span>
+                                    Résumé Express
+                                </div>
+                                <div class="card-subtitle">Analyse rapide • Lecture 30 secondes</div>
+                            </div>
+                            <div class="card-content-advanced">
+                                <div id="resume-court">{{ resumecourt|safe }}</div>
+                            </div>
+                        </div>
+
+                        <div class="result-card-advanced detailed fade-in-up delay-1">
+                            <div class="card-header-advanced">
+                                <div class="card-title">
+                                    <span class="card-icon">📊</span>
+                                    Analyse Détaillée
+                                </div>
+                                <div class="card-subtitle">Analyse intermédiaire • Lecture 2 minutes</div>
+                            </div>
+                            <div class="card-content-advanced">
+                                <div id="resume-moyen">{{ resumemoy|safe }}</div>
+                            </div>
+                        </div>
+
+                        <div class="result-card-advanced complete fade-in-up delay-2">
+                            <div class="card-header-advanced">
+                                <div class="card-title">
+                                    <span class="card-icon">🧠</span>
+                                    Rapport Complet
+                                </div>
+                                <div class="card-subtitle">Analyse exhaustive • Lecture 5 minutes</div>
+                            </div>
+                            <div class="card-content-advanced">
+                                <div id="resume-long">{{ resumelong|safe }}</div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div style="text-align: center;">
+                        <a href="/" class="back-btn-advanced">
+                            <span class="back-icon">←</span>
+                            Analyser un nouveau document
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </div>
+        {% if resumee %}
+        <div class="output-section visible" id="outputSection">
+            <div class="output-label">
+                <span><i class="fas fa-lightbulb"></i> AI Generated Summary</span>
+                <button class="copy-btn" id="copyBtn">
+                    <i class="fas fa-copy"></i> Copy
+                </button>
+            </div>
+            <h2>Résumé :</h2>
+        <textarea rows="10" cols="50" readonly>{{ resumee }}</textarea>
+        </div> 
+        
+        {% endif %}
+    </div>
+    </div>
+
+    <script>
+        // Création des particules d'arrière-plan
+        function createParticles() {
+            const particles = document.getElementById('particles');
+            const particleCount = 50;
+            
+            for (let i = 0; i < particleCount; i++) {
+                const particle = document.createElement('div');
+                particle.className = 'particle';
+                particle.style.left = Math.random() * 100 + '%';
+                particle.style.width = Math.random() * 6 + 2 + 'px';
+                particle.style.height = particle.style.width;
+                particle.style.animationDelay = Math.random() * 20 + 's';
+                particle.style.animationDuration = (Math.random() * 10 + 10) + 's';
+                particles.appendChild(particle);
+            }
+        }
+
+        // Gestion du drag-and-drop et du téléchargement de fichiers
+        const uploadContainer = document.getElementById('uploadContainer');
+        const fileInput = document.getElementById('fileInput');
+        const uploadForm = document.getElementById('uploadForm');
+        const loadingOverlay = document.getElementById('loadingOverlay');
+
+        uploadContainer.addEventListener('dragover', (e) => {
+            e.preventDefault();
+            uploadContainer.style.borderColor = 'rgba(102, 126, 234, 0.8)';
+            uploadContainer.style.background = 'rgba(102, 126, 234, 0.1)';
+            uploadContainer.style.transform = 'scale(1.02)';
+        });
+
+        uploadContainer.addEventListener('dragleave', (e) => {
+            e.preventDefault();
+            uploadContainer.style.borderColor = 'rgba(102, 126, 234, 0.4)';
+            uploadContainer.style.background = 'rgba(255, 255, 255, 0.05)';
+            uploadContainer.style.transform = 'scale(1)';
+        });
+
+        uploadContainer.addEventListener('drop', (e) => {
+            e.preventDefault();
+            const files = e.dataTransfer.files;
+            if (files.length > 0 && files[0].type === 'application/pdf') {
+                fileInput.files = files;
+                updateFileDisplay(files[0]);
+            }
+            uploadContainer.style.borderColor = 'rgba(102, 126, 234, 0.4)';
+            uploadContainer.style.background = 'rgba(255, 255, 255, 0.05)';
+            uploadContainer.style.transform = 'scale(1)';
+        });
+
+        fileInput.addEventListener('change', (e) => {
+            if (e.target.files.length > 0) {
+                updateFileDisplay(e.target.files[0]);
+            }
+        });
+
+        function updateFileDisplay(file) {
+            const uploadText = uploadContainer.querySelector('.upload-text');
+            const uploadIcon = uploadContainer.querySelector('.upload-icon');
+            uploadText.textContent = `Fichier sélectionné: ${file.name}`;
+            uploadIcon.textContent = '✅';
+            uploadContainer.style.borderColor = '#10b981';
+            uploadContainer.style.background = 'rgba(16, 185, 129, 0.1)';
+        }
+
+        // Gestion de la soumission du formulaire avec AJAX
+        uploadForm.addEventListener('submit', async (e) => {
+            e.preventDefault();
+            if (fileInput.files.length > 0) {
+                loadingOverlay.style.display = 'flex';
+                const formData = new FormData(uploadForm);
+                try {
+                    const response = await fetch('/', {
+                        method: 'POST',
+                        body: formData
+                    });
+                    if (response.ok) {
+                        // Recharger la page pour afficher les résultats rendus par Flask
+                        window.location.reload();
+                    } else {
+                        console.error('Erreur serveur:', response.status);
+                        loadingOverlay.style.display = 'none';
+                    }
+                } catch (error) {
+                    console.error('Erreur réseau:', error);
+                    loadingOverlay.style.display = 'none';
+                }
+            }
+        });
+
+        // Effets de survol 3D pour la carte principale
+        const mainCard = document.getElementById('mainCard');
+        mainCard.addEventListener('mousemove', (e) => {
+            const rect = mainCard.getBoundingClientRect();
+            const x = e.clientX - rect.left;
+            const y = e.clientY - rect.top;
+            const centerX = rect.width / 2;
+            const centerY = rect.height / 2;
+            const rotateX = (y - centerY) / centerY * -5;
+            const rotateY = (x - centerX) / centerX * 5;
+            if (window.innerWidth > 768) {
+                mainCard.style.transform = `perspective(1000px) rotateX(${rotateX}deg) rotateY(${rotateY}deg)`;
+            }
+        });
+
+        mainCard.addEventListener('mouseleave', () => {
+            if (window.innerWidth > 768) {
+                mainCard.style.transform = 'perspective(1000px) rotateX(0deg) rotateY(0deg)';
+            }
+        });
+
+        // Effet de frappe pour le titre
+        document.addEventListener('DOMContentLoaded', () => {
+            createParticles();
+            const heroTitle = document.querySelector('.hero-title');
+            if (heroTitle) {
+                const originalText = heroTitle.textContent;
+                heroTitle.textContent = '';
+                let i = 0;
+                const typeWriter = () => {
+                    if (i < originalText.length) {
+                        heroTitle.textContent += originalText.charAt(i);
+                        i++;
+                        setTimeout(typeWriter, 100);
+                    }
+                };
+                setTimeout(typeWriter, 1000);
+            }
+        });
+
+        // Optimisation des performances pour les animations
+        if (window.matchMedia('(prefers-reduced-motion: reduce)').matches) {
+            document.querySelectorAll('*').forEach(el => {
+                el.style.animation = 'none';
+                el.style.transition = 'none';
+            });
+        }
+    </script>
+</body>
+</html>
